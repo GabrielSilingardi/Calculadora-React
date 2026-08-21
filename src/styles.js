@@ -1,32 +1,33 @@
 import styled from 'styled-components';
 
-export const Container = styled.div`
-    width: 100%;
-    height: 100vh;
-    background-color: #CACACA;
+export const Container = styled.div({
+    width: '100%',
+    height: '100vh',
+    backgroundColor: '#1E2227',
 
-    display: flex;
-    align-items: center;
-    justify-content: center;
-`
+    display: 'flex',
+    alignItems: 'center',      
+    justifyContent: 'center'   
+});
 
+export const Content = styled.div({
+    backgroundColor: '#1E2227',
+    width: '30%',
+    borderRadius: '20px',       
+    overflow: 'hidden'
+});
 
-export const Content = styled.div`
-    background-color: #FFFFFF;
-    width: 50%;
-`
+export const Row = styled.div({
+    display: 'grid',
+    gridTemplateColumns: 'repeat(4, 1fr)',
+    flexDirection: 'row',                 
+    justifyContent: 'space-between',      
+    alignItems: 'center'                  
+});
 
-export const Row = styled.div`
-    display:flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-`
-
-export const Column = styled.div`
-    display:flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: center;
-`
-
+export const Column = styled.div({
+    display: 'flex',
+    flexDirection: 'column',
+    justifyContent: 'space-between',
+    alignItems: 'center'
+});

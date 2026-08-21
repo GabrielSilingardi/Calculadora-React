@@ -1,29 +1,29 @@
 import styled from 'styled-components';
 
-export const InputContainer = styled.div`
-    width: 100%;
-    height: 75px;
-    background-color: #AAAAFF;
+export const InputContainer = styled.div({
+    width: "100%",
+    height: "75px",
 
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "flex-end",
 
-    font-size: 24px;
-    font-family: 'Roboto';
+    fontSize: "24px",
+    fontFamily: 'Roboto',
     
 
-    input {
-        width: 100%;
-        height: 75px;
-        background-color: #AAAAFF;
-        border: 0;
-        display: flex;
-        flex-direction: column;
-        align-items: flex-end;
-        padding: 0 10px;
-        font-size: 24px;
-        font-family: 'Roboto';
-        color: #FFFFFF;
+    "input": {
+        width: "100%",
+        height: "75px",
+        backgroundColor: "#31363d",
+        border: 0,
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "flex-end",
+        padding: "0 10px",
+        fontSize: "24px",
+        fontFamily: 'Roboto',
+        textAlign: "right",
+        color: "#ffffff",
     }
-`
+})

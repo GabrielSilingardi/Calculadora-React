@@ -1,9 +1,9 @@
 
 import { ButtonContainer } from './styles';
 
-const Button = ({label, onClick}) => {
+const Button = ({label, onClick, className}) => {
     return (
-      <ButtonContainer onClick={onClick} type="button">
+      <ButtonContainer className={className} onClick={onClick} type="button">
        {label}
       </ButtonContainer>
     );
